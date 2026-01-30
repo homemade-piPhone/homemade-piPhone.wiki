@@ -19,3 +19,22 @@ Video about 3CX phone system, connecting vintage phones and using RaspberryPi: h
 - 3CX phone system seems free for up to 10 users: https://www.3cx.com/smb/
 
 - old phones use an Analog Telephone Adapter (ATA) such as: https://a.co/d/0QGKChV
+
+## Phone Service
+
+[voip.ms](https://voip.ms/pricing) provides phone service for ~$1/mo.
+
+## Analog phone
+
+Several options for analog phone devices:
+
+- [Rotary dial phone](https://a.co/d/fRwcqi1) ~$40
+- ...
+
+## Analog telephone adapter (ATA)
+
+[Grandstream HT801](https://a.co/d/1d57qn6) convert one analog phone line
+
+## Phone server
+
+[3CX SMB](https://www.3cx.com/smb/get-started/)

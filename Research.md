@@ -35,6 +35,8 @@ Several options for analog phone devices:
 
 [Grandstream HT801](https://a.co/d/1d57qn6) convert one analog phone line
 
+Once connected, dial ***02 on the phone to hear its IP address.
+
 ## Phone server
 
 [3CX SMB](https://www.3cx.com/smb/get-started/)

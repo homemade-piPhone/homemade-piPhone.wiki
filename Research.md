@@ -40,3 +40,10 @@ Once connected, dial ***02 on the phone to hear its IP address.
 ## Phone server
 
 [3CX SMB](https://www.3cx.com/smb/get-started/)
+
+## Connection phone service to phone
+
+### voip.ms to HT801
+
+https://wiki.voip.ms/article/Grandstream_HandyTone_802_-_HT802
+
